@@ -1,0 +1,479 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-20T00:00:00.000Z",
+  "ranges": [
+    {
+      "id": "karpaty-zachodnie",
+      "name": "Karpaty Zachodnie",
+      "level": "province",
+      "parentId": null,
+      "gotCode": null,
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Karpaty_Zachodnie",
+      "description": null,
+      "sortOrder": 1
+    },
+    {
+      "id": "lancuch-tatrzanski",
+      "name": "Łańcuch Tatrzański",
+      "level": "macroregion",
+      "parentId": "karpaty-zachodnie",
+      "gotCode": null,
+      "wikiUrl": null,
+      "description": null,
+      "sortOrder": 2
+    },
+    {
+      "id": "tatry",
+      "name": "Tatry",
+      "level": "range",
+      "parentId": "lancuch-tatrzanski",
+      "gotCode": null,
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Tatry",
+      "description": "Najwyższe polskie góry, część Tatr Wysokich i Zachodnich.",
+      "sortOrder": 3
+    },
+    {
+      "id": "tatry-wysokie",
+      "name": "Tatry Wysokie",
+      "level": "subrange",
+      "parentId": "tatry",
+      "gotCode": "T.01",
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Tatry_Wysokie",
+      "description": null,
+      "sortOrder": 4
+    },
+    {
+      "id": "tatry-zachodnie",
+      "name": "Tatry Zachodnie",
+      "level": "subrange",
+      "parentId": "tatry",
+      "gotCode": "T.02",
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Tatry_Zachodnie",
+      "description": null,
+      "sortOrder": 5
+    },
+    {
+      "id": "beskidy-zachodnie",
+      "name": "Beskidy Zachodnie",
+      "level": "macroregion",
+      "parentId": "karpaty-zachodnie",
+      "gotCode": null,
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Beskidy_Zachodnie",
+      "description": null,
+      "sortOrder": 6
+    },
+    {
+      "id": "beskid-sadecki",
+      "name": "Beskid Sądecki",
+      "level": "range",
+      "parentId": "beskidy-zachodnie",
+      "gotCode": null,
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Beskid_S%C4%85decki",
+      "description": null,
+      "sortOrder": 7
+    },
+    {
+      "id": "pasmo-radziejowej",
+      "name": "Pasmo Radziejowej",
+      "level": "subrange",
+      "parentId": "beskid-sadecki",
+      "gotCode": null,
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Pasmo_Radziejowej",
+      "description": null,
+      "sortOrder": 8
+    },
+    {
+      "id": "pasmo-jaworzyny-krynickiej",
+      "name": "Pasmo Jaworzyny Krynickiej",
+      "level": "subrange",
+      "parentId": "beskid-sadecki",
+      "gotCode": null,
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Pasmo_Jaworzyny_Kr%C4%99_nickiej",
+      "description": null,
+      "sortOrder": 9
+    },
+    {
+      "id": "beskid-zywiecki",
+      "name": "Beskid Żywiecki",
+      "level": "range",
+      "parentId": "beskidy-zachodnie",
+      "gotCode": "BZ.09",
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Beskid_%C5%BBywiecki",
+      "description": null,
+      "sortOrder": 10
+    },
+    {
+      "id": "sudety",
+      "name": "Sudety",
+      "level": "province",
+      "parentId": null,
+      "gotCode": null,
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Sudety",
+      "description": null,
+      "sortOrder": 11
+    },
+    {
+      "id": "sudety-zachodnie",
+      "name": "Sudety Zachodnie",
+      "level": "macroregion",
+      "parentId": "sudety",
+      "gotCode": null,
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Sudety_Zachodnie",
+      "description": null,
+      "sortOrder": 12
+    },
+    {
+      "id": "karkonosze",
+      "name": "Karkonosze",
+      "level": "range",
+      "parentId": "sudety-zachodnie",
+      "gotCode": null,
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Karkonosze",
+      "description": null,
+      "sortOrder": 13
+    },
+    {
+      "id": "karpaty-wschodnie",
+      "name": "Karpaty Wschodnie",
+      "level": "province",
+      "parentId": null,
+      "gotCode": null,
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Karpaty_Wschodnie",
+      "description": null,
+      "sortOrder": 14
+    },
+    {
+      "id": "beskidy-wschodnie",
+      "name": "Beskidy Wschodnie",
+      "level": "macroregion",
+      "parentId": "karpaty-wschodnie",
+      "gotCode": null,
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Beskidy_Wschodnie",
+      "description": null,
+      "sortOrder": 15
+    },
+    {
+      "id": "bieszczady",
+      "name": "Bieszczady",
+      "level": "range",
+      "parentId": "beskidy-wschodnie",
+      "gotCode": null,
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Bieszczady",
+      "description": null,
+      "sortOrder": 16
+    }
+  ],
+  "places": [
+    {
+      "id": "rysy",
+      "name": "Rysy",
+      "category": "peak",
+      "elevationM": 2499,
+      "rangeId": "tatry-wysokie",
+      "coords": {
+        "lat": 49.1794,
+        "lng": 20.0883
+      },
+      "parkingCoords": {
+        "lat": 49.2434,
+        "lng": 20.0219
+      },
+      "directions": "Szlak z Morskiego Oka przez Czarny Staw pod Rysami. Latem sezonowo, zgodnie z komunikatami TPN.",
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Rysy",
+      "sketch": null,
+      "sketchUrl": null
+    },
+    {
+      "id": "starorobocianski-wierch",
+      "name": "Starorobociański Wierch",
+      "category": "peak",
+      "elevationM": 2176,
+      "rangeId": "tatry-zachodnie",
+      "coords": {
+        "lat": 49.2,
+        "lng": 19.9667
+      },
+      "parkingCoords": {
+        "lat": 49.2434,
+        "lng": 20.0219
+      },
+      "directions": "Szlak z Doliny Roztoki lub z Przełęczy Iwaniackiej.",
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Starorobociański_Wierch",
+      "sketch": null,
+      "sketchUrl": null
+    },
+    {
+      "id": "radziejowa",
+      "name": "Radziejowa",
+      "category": "peak",
+      "elevationM": 1266,
+      "rangeId": "pasmo-radziejowej",
+      "coords": {
+        "lat": 49.4,
+        "lng": 20.4
+      },
+      "parkingCoords": null,
+      "directions": null,
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Radziejowa_(Beskid_Sądecki)",
+      "sketch": null,
+      "sketchUrl": null
+    },
+    {
+      "id": "jaworzyna-krynicka",
+      "name": "Jaworzyna Krynicka",
+      "category": "peak",
+      "elevationM": 1114,
+      "rangeId": "pasmo-jaworzyny-krynickiej",
+      "coords": {
+        "lat": 49.4,
+        "lng": 20.95
+      },
+      "parkingCoords": null,
+      "directions": null,
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Jaworzyna_Krynicka",
+      "sketch": null,
+      "sketchUrl": null
+    },
+    {
+      "id": "sniezka",
+      "name": "Śnieżka",
+      "category": "peak",
+      "elevationM": 1603,
+      "rangeId": "karkonosze",
+      "coords": {
+        "lat": 50.7361,
+        "lng": 15.7397
+      },
+      "parkingCoords": null,
+      "directions": null,
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Śnieżka",
+      "sketch": null,
+      "sketchUrl": null
+    },
+    {
+      "id": "babia-gora",
+      "name": "Babia Góra",
+      "category": "peak",
+      "elevationM": 1725,
+      "rangeId": "beskid-zywiecki",
+      "coords": {
+        "lat": 49.5731,
+        "lng": 19.5296
+      },
+      "parkingCoords": null,
+      "directions": null,
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Babia_Góra",
+      "sketch": null,
+      "sketchUrl": null
+    },
+    {
+      "id": "tarnica",
+      "name": "Tarnica",
+      "category": "peak",
+      "elevationM": 1346,
+      "rangeId": "bieszczady",
+      "coords": {
+        "lat": 49.0839,
+        "lng": 22.6834
+      },
+      "parkingCoords": null,
+      "directions": null,
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Tarnica_(szczyt_w_Bieszczadach)",
+      "sketch": null,
+      "sketchUrl": null
+    },
+    {
+      "id": "przeleczy-zawrat",
+      "name": "Przełęcz Zawrat",
+      "category": "pass",
+      "elevationM": 2159,
+      "rangeId": "tatry-wysokie",
+      "coords": {
+        "lat": 49.1866,
+        "lng": 20.0755
+      },
+      "parkingCoords": null,
+      "directions": null,
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Przełęcz_Zawrat",
+      "sketch": null,
+      "sketchUrl": null
+    },
+    {
+      "id": "schronisko-dolina-pieciu-stawow",
+      "name": "Schronisko w Dolinie Pięciu Stawów Polskich",
+      "category": "shelter",
+      "elevationM": 1671,
+      "rangeId": "tatry-wysokie",
+      "coords": {
+        "lat": 49.2,
+        "lng": 20.0717
+      },
+      "parkingCoords": null,
+      "directions": null,
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Schronisko_w_Dolinie_Pięciu_Stawów_Polskich",
+      "sketch": null,
+      "sketchUrl": null
+    },
+    {
+      "id": "morskie-oko",
+      "name": "Morskie Oko",
+      "category": "lake",
+      "elevationM": 1395,
+      "rangeId": "tatry-wysokie",
+      "coords": {
+        "lat": 49.1978,
+        "lng": 20.0689
+      },
+      "parkingCoords": {
+        "lat": 49.2434,
+        "lng": 20.0219
+      },
+      "directions": "Szlak z Palenicy Białczańskiej lub dojazd busem z Łysej Polany.",
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Morskie_Oko",
+      "sketch": null,
+      "sketchUrl": null
+    },
+    {
+      "id": "wielka-siklawa",
+      "name": "Wielka Siklawa",
+      "category": "waterfall",
+      "elevationM": 1480,
+      "rangeId": "tatry-wysokie",
+      "coords": {
+        "lat": 49.2,
+        "lng": 20.0603
+      },
+      "parkingCoords": null,
+      "directions": null,
+      "wikiUrl": "https://pl.wikipedia.org/wiki/Wielka_Siklawa",
+      "sketch": null,
+      "sketchUrl": null
+    },
+    {
+      "id": "rownia-pod-sniezka",
+      "name": "Równia pod Śnieżką",
+      "category": "trail_junction",
+      "elevationM": 1199,
+      "rangeId": "karkonosze",
+      "coords": {
+        "lat": 50.7417,
+        "lng": 15.7278
+      },
+      "parkingCoords": null,
+      "directions": null,
+      "wikiUrl": null,
+      "sketch": null,
+      "sketchUrl": null
+    },
+    {
+      "id": "kaplica-na-wiktorowkach",
+      "name": "Kaplica na Wiktorówkach",
+      "category": "landmark",
+      "elevationM": 1000,
+      "rangeId": "tatry-wysokie",
+      "coords": {
+        "lat": 49.2,
+        "lng": 20.0042
+      },
+      "parkingCoords": null,
+      "directions": null,
+      "wikiUrl": null,
+      "sketch": null,
+      "sketchUrl": null
+    }
+  ],
+  "badges": [
+    {
+      "id": "korona-gor-polski",
+      "name": "Korona Gór Polski",
+      "category": "crown",
+      "description": "Najwyższe szczyty Polski. Uproszczony zestaw demonstracyjny.",
+      "requiredCount": null,
+      "sortOrder": 1
+    },
+    {
+      "id": "korona-beskidu-sadeckiego",
+      "name": "Korona Beskidu Sądeckiego",
+      "category": "crown",
+      "description": "Najwyższe szczyty Beskidu Sądeckiego. Uproszczony zestaw demonstracyjny.",
+      "requiredCount": null,
+      "sortOrder": 2
+    },
+    {
+      "id": "tatrzanskie-klasyki",
+      "name": "Tatrzańskie Klasyki",
+      "category": "badge",
+      "description": "Klasyczne miejsca Tatr: szczyt, staw, przełęcz, schronisko i kaplica.",
+      "requiredCount": null,
+      "sortOrder": 3
+    }
+  ],
+  "badgePlaces": [
+    {
+      "badgeId": "korona-gor-polski",
+      "placeId": "rysy",
+      "sortOrder": 1,
+      "notes": null
+    },
+    {
+      "badgeId": "korona-gor-polski",
+      "placeId": "sniezka",
+      "sortOrder": 2,
+      "notes": null
+    },
+    {
+      "badgeId": "korona-gor-polski",
+      "placeId": "babia-gora",
+      "sortOrder": 3,
+      "notes": null
+    },
+    {
+      "badgeId": "korona-gor-polski",
+      "placeId": "tarnica",
+      "sortOrder": 4,
+      "notes": "Uproszczona lista demonstracyjna."
+    },
+    {
+      "badgeId": "korona-beskidu-sadeckiego",
+      "placeId": "radziejowa",
+      "sortOrder": 1,
+      "notes": null
+    },
+    {
+      "badgeId": "korona-beskidu-sadeckiego",
+      "placeId": "jaworzyna-krynicka",
+      "sortOrder": 2,
+      "notes": null
+    },
+    {
+      "badgeId": "tatrzanskie-klasyki",
+      "placeId": "rysy",
+      "sortOrder": 1,
+      "notes": null
+    },
+    {
+      "badgeId": "tatrzanskie-klasyki",
+      "placeId": "morskie-oko",
+      "sortOrder": 2,
+      "notes": null
+    },
+    {
+      "badgeId": "tatrzanskie-klasyki",
+      "placeId": "przeleczy-zawrat",
+      "sortOrder": 3,
+      "notes": null
+    },
+    {
+      "badgeId": "tatrzanskie-klasyki",
+      "placeId": "schronisko-dolina-pieciu-stawow",
+      "sortOrder": 4,
+      "notes": null
+    },
+    {
+      "badgeId": "tatrzanskie-klasyki",
+      "placeId": "kaplica-na-wiktorowkach",
+      "sortOrder": 5,
+      "notes": null
+    }
+  ]
+}
